@@ -1,0 +1,14 @@
+﻿{
+  "name": "aws-pipeline-demo",
+  "version": "1.0.0",
+  "description": "Demo de despliegue continuo con CodePipeline y Elastic Beanstalk",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  },
+  "author": "Cesar",
+  "license": "ISC"
+}
